@@ -1,0 +1,46 @@
+services:
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: example_root_pw
+      MYSQL_DATABASE: election_db
+      MYSQL_USER: election_user
+      MYSQL_PASSWORD: election_pass
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./server/seed:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "3306:3306"
+
+  server:
+    build: ./server
+    restart: unless-stopped
+    environment:
+      MYSQL_HOST: db
+      MYSQL_PORT: 3306
+      MYSQL_USER: election_user
+      MYSQL_PASSWORD: election_pass
+      MYSQL_DATABASE: election_db
+      SERVER_PORT: 5000
+      JWT_SECRET: change_this_secret
+    volumes:
+      - ./server:/app
+      - /app/node_modules
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+
+  client:
+    build: ./client
+    restart: unless-stopped
+    environment:
+      REACT_APP_API_URL: http://server:5000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - server
+
+volumes:
+  db_data:

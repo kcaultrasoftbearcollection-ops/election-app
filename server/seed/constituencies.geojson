@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Ang Mo Kio", "code": "AMK" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.837, 1.369],
+            [103.846, 1.369],
+            [103.846, 1.379],
+            [103.837, 1.379],
+            [103.837, 1.369]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Aljunied GRC", "code": "ALJ-GRC" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.892, 1.311],
+            [103.902, 1.311],
+            [103.902, 1.321],
+            [103.892, 1.321],
+            [103.892, 1.311]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bishan-Toa Payoh GRC", "code": "BTP-GRC" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.833, 1.342],
+            [103.845, 1.342],
+            [103.845, 1.354],
+            [103.833, 1.354],
+            [103.833, 1.342]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bukit Timah", "code": "BT" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.790, 1.325],
+            [103.805, 1.325],
+            [103.805, 1.340],
+            [103.790, 1.340],
+            [103.790, 1.325]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "East Coast GRC", "code": "ECC-GRC" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.915, 1.300],
+            [103.942, 1.300],
+            [103.942, 1.317],
+            [103.915, 1.317],
+            [103.915, 1.300]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Jurong GRC", "code": "JUR-GRC" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.710, 1.330],
+            [103.735, 1.330],
+            [103.735, 1.345],
+            [103.710, 1.345],
+            [103.710, 1.330]
+          ]
+        ]
+      }
+    }
+  ]
+}

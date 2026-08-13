@@ -1,0 +1,6 @@
+[
+  { "id": 1, "code": "PAP", "name": "People's Action Party" },
+  { "id": 2, "code": "WP", "name": "Workers' Party" },
+  { "id": 3, "code": "PSP", "name": "Progress Singapore Party" },
+  { "id": 4, "code": "SPP", "name": "Singapore People's Party" }
+]

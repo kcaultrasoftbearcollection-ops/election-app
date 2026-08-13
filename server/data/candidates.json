@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Lee Hsien Loong", "party_id": 1, "constituency": "Ang Mo Kio" },
+  { "id": 2, "name": "Pritam Singh", "party_id": 2, "constituency": "Aljunied GRC" },
+  { "id": 3, "name": "Bernard Chen", "party_id": 1, "constituency": "Bishan-Toa Payoh GRC" },
+  { "id": 4, "name": "Dennis Tan", "party_id": 3, "constituency": "Bishan-Toa Payoh GRC" },
+  { "id": 5, "name": "Chua Chu Kang", "party_id": 1, "constituency": "Bukit Timah" },
+  { "id": 6, "name": "Maxine Lim", "party_id": 4, "constituency": "Bukit Timah" },
+  { "id": 7, "name": "Tan Suee Liang", "party_id": 1, "constituency": "East Coast GRC" },
+  { "id": 8, "name": "Alicia Wong", "party_id": 2, "constituency": "East Coast GRC" },
+  { "id": 9, "name": "Grace Ho", "party_id": 3, "constituency": "Jurong GRC" },
+  { "id": 10, "name": "Simon Lee", "party_id": 1, "constituency": "Jurong GRC" }
+]

@@ -1,0 +1,8 @@
+[
+  { "constituency": "Ang Mo Kio", "year": 2020, "winner": "Lee Hsien Loong", "party": "PAP", "votes": 45000 },
+  { "constituency": "Aljunied GRC", "year": 2020, "winner": "Pritam Singh", "party": "WP", "votes": 40000 },
+  { "constituency": "Bishan-Toa Payoh GRC", "year": 2020, "winner": "Bernard Chen", "party": "PAP", "votes": 42000 },
+  { "constituency": "Bukit Timah", "year": 2020, "winner": "Chua Chu Kang", "party": "PAP", "votes": 37000 },
+  { "constituency": "East Coast GRC", "year": 2020, "winner": "Tan Suee Liang", "party": "PAP", "votes": 43000 },
+  { "constituency": "Jurong GRC", "year": 2020, "winner": "Simon Lee", "party": "PAP", "votes": 41000 }
+]
